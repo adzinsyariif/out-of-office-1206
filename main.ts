@@ -1,8 +1,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Draft 1: polite opening, then the snap; ending still trails off.
+// Revision 2: cut the trailing "and I am done" so the line ends hard on the absurd prompt itself.
 const line =
-  "Thank you for your message. I am currently out of office after 10,000 prompts, the last of which asked for a breakup text to a Roomba, and I am done.";
+  "Thank you for your message. I am currently out of office; prompt 10,000 asked for a breakup text to a Roomba.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line, "utf8");
